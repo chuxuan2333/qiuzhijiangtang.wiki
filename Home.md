@@ -79,13 +79,13 @@ step2: 在LM2站点，飞盘从货架0层取货.<br>
 :-----------: | :-----------: | :-----------
 ip      |     飞盘网关IP地址    |       
 port      |     飞盘网关端口号    |       
-adjust_height      |     取货、放货时飞盘调整高度   |       数值9000对应15mm
+adjust_height      |     取货、放货时飞盘调整高度   |       
 shuttle_deviation   |   飞盘爬升误差   |   数值9000对应15mm
 fork_deviation   |   货叉伸缩误差   |   数值10000对应21.2mm
-max_try_times   |  最大读取次数   |   数值9000对应15mm
+max_try_times   |  最大读取次数   |   
 roller_high   |   滚筒线取放货上位高度   |   数值9000对应15mm
 roller_low   |   滚筒线取放货下位高度   |   数值9000对应15mm
-roller_fork_diff   |   滚筒线货叉左右伸缩差值   |   数值9000对应15mm
+roller_fork_diff   |   滚筒线货叉左右伸缩差值   |   数值10000对应21.2mm
 shuttle_add_info   |   飞盘移动附加信息   |   默认为3
 fork_add_info   |   货叉伸缩附加信息   |   默认为3
 
