@@ -45,30 +45,34 @@ f      |     SHUTTLE_STATE_BRAKE_HARDWARE_OVERRIDE_TRIGGERED   |       制动硬
 任务 ：AGV从站点LM1去站点LM2取货。
 
 Step1: AGV从站点LM1导航到站点LM2, JackLoad.<br>
-`{
-       "id": "LM2", 
-       "source_id": "LM1",
-       "task_id": "12345678",
-       "operation":"JackLoad"
-}`
+```
+{
+        "id": "LM2",
+        "source_id": "LM1",
+        "task_id": "12345678",
+        "operation":"JackLoad"
+}
+```
 
 step2: 在LM2站点，飞盘从货架0层取货.<br>
-`{
+```
+{
         "operation": "script",
         "id": "SELF_POSITION",
         "source_id": "SELF_POSITION",
         "task_id": "123456",
         "script_name": "shuttle_task.py",
         "script_args": {
-            "operation": "load",
-            "location_type": "shelf",
-            "shelf_level": 0,
-            "direction": "left",
-            "wheel_speed": 60000,
-            "fork_position": 580000,
-            "fork_speed": 50000
-       }
-}`
+             "operation": "load",
+             "location_type": "shelf",
+             "shelf_level": 0,
+             "direction": "left",
+             "wheel_speed": 60000,
+             "fork_position": 580000,
+             "fork_speed": 50000
+         }
+}
+```
 
 2.5 shuttle_task.py脚本执行后，会在同目录下自动生成 /params/shuttle_task.json参数配置文件,roboshop运行时传入的参数优先级高于json文件配置参数，部分参数说明如下(其余参数说明见上表)：
 参数 | 说明 | 备注
